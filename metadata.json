@@ -1,0 +1,6 @@
+{
+  "name": "Signova AI",
+  "description": "Indian Sign Language (ISL) to Text and Voice communication platform. Your Hands Speak. AI Gives Them a Voice.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
